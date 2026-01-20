@@ -1,0 +1,8 @@
+streamlit
+dashscope
+pandas
+openpyxl
+xlsxwriter
+pdfplumber
+python-docx
+python-pptx
